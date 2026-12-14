@@ -1,0 +1,11 @@
+size,sink_rate,is_tactical,sales
+6,medium,True,145
+6,medium,False,92
+6,fast,True,210
+6,fast,False,134
+5,fast,True,180
+5,fast,False,115
+nacho,fast,True,260
+nacho,fast,False,175
+big nacho,fast,True,195
+big nacho,fast,False,128
