@@ -17,7 +17,9 @@ def main() -> None:
 
     totalSales = sum(bait.sales for bait in baits)
     tacticalSales = sum(bait.sales for bait in baits if bait.isTact)
+    todaydate = bait.date_made()
 
+    print(f"Date created {todaydate}")
     print(f"Total Burrito Sales: {totalSales}")
     print(f"Total Tactical Burritos: {tacticalSales}")
 
